@@ -12,5 +12,3 @@ Dört haftada yirmi ders var:
 Her derste video anlatım, etkinlikler, alıştırma, değerlendirme ve yazdırılabilir dört çeşit föy bulunuyor. Her haftanın sonunda bir oyun var.
 
 Okul modu akıllı tahtada ders anlatmak için, ev modu öğrencilerin evde çalışması için.
-
-Hazırlayan: Zeynep Şevval Bozdağ
